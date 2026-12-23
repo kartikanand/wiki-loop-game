@@ -2,6 +2,8 @@
 
 A browser-based puzzle game where you navigate through Wikipedia articles to create loops back to your starting article in exactly the target number of steps.
 
+**Live site: https://kartikanand.github.io/wiki-loop-game/**
+
 ## Game Rules
 
 ### Objective
